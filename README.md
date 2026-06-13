@@ -15,13 +15,13 @@ This repository documents my Core Java learning journey as I prepare for Java Ba
 * Operators
 * Input/Output
 * Control Statements
-* Methods
+* Strings
 * Arrays
+* Object-Oriented Programming (OOP)
+* Method
 
 ## Upcoming Topics
 
-* Strings
-* Object-Oriented Programming (OOP)
 * Collections Framework
 * Exception Handling
 * Generics
