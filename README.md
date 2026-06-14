@@ -13,9 +13,8 @@ Core-Java-Learning/
 │   ├── array.java
 │   └── twoDArray.java
 │
-├── 02-Methods/
-├── 03-Strings/
-├── 04-OOP/
+├── 02-Class/
+|
 ├── 05-Collections/
 ├── 06-Exception-Handling/
 ├── 07-Multithreading/
